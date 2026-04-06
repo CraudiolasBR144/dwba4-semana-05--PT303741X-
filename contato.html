@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - IFSP</title>
+    <link rel="icon" href="https://raw.githubusercontent.com/DWBA4/dwba4_semana_imagens/refs/heads/master/favicon.ico" type="image/x-icon">
+
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            background: #fff;
+            color: #000;
+        }
+
+        .pagina {
+            padding: 8px 12px;
+        }
+
+        .menu {
+            text-align: right;
+            font-size: 14px;
+            margin-top: 6px;
+            margin-bottom: 40px;
+        }
+
+        .menu a {
+            color: #551A8B;
+            text-decoration: underline;
+        }
+
+        .logo {
+            margin-bottom: 18px;
+        }
+
+        .logo img {
+            width: 355px;
+            height: auto;
+            display: block;
+        }
+
+        h1 {
+            font-size: 31px;
+            margin: 0 0 18px 0;
+            font-weight: bold;
+        }
+
+        form {
+            width: 100%;
+        }
+
+        .linha {
+            margin-bottom: 2px;
+            white-space: nowrap;
+        }
+
+        .linha label {
+            display: inline-block;
+            width: 58px;
+            font-size: 16px;
+            vertical-align: top;
+        }
+
+        .linha input[type="text"],
+        .linha input[type="email"],
+        .linha input[type="tel"],
+        .linha select {
+            width: 180px;
+            height: 22px;
+            box-sizing: border-box;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 14px;
+        }
+
+        .linha textarea {
+            width: 230px;
+            height: 72px;
+            resize: none;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 14px;
+            vertical-align: top;
+        }
+
+        .telefone-exemplo {
+            margin-left: 4px;
+            font-size: 16px;
+        }
+
+        fieldset {
+            border: 1px solid #808080;
+            margin: 4px 0 6px 36px;
+            padding: 8px 10px 10px 10px;
+            width: calc(100% - 60px);
+            box-sizing: border-box;
+        }
+
+        legend {
+            padding: 0 4px;
+            font-size: 16px;
+        }
+
+        .opcoes label {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .botao {
+            margin-left: 24px;
+            margin-top: 2px;
+        }
+
+        .facebook {
+            margin-top: 58px;
+            margin-bottom: 20px;
+        }
+
+        .facebook img {
+            width: 42px;
+            height: 42px;
+            display: block;
+        }
+
+        .rodape {
+            font-size: 16px;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="pagina">
+
+        <div class="menu">
+            <a href="index.html">HOME</a> |
+            <a href="eventos.html">EVENTOS</a> |
+            <a href="contato.html">CONTATO</a> |
+            <a href="sobre.html">SOBRE</a> |
+            <a href="entrar.html">ENTRAR</a>
+        </div>
+
+        <div class="logo">
+            <!-- coloque aqui a imagem do logo -->
+            <img src="https://github.com/DWBA4/dwba4_semana_imagens/blob/master/Logo.jpg?raw=true" alt="Logo IFSP">
+        </div>
+
+        <h1>Mande uma mensagem</h1>
+
+        <form>
+            <div class="linha">
+                <label for="nome">* Nome</label>
+                <input type="text" id="nome" name="nome" required autocomplete="name">
+            </div>
+
+            <div class="linha">
+                <label for="email">* E-Mail</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+
+            <div class="linha">
+                <label for="telefone">* Telefone</label>
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    required
+                    autocomplete="tel"
+                    pattern="\([0-9]{2}\)\s[0-9]{5}-[0-9]{4}"
+                    title="Use o formato: (99) 99999-9999"
+                >
+                <span class="telefone-exemplo">(99) 99999-9999</span>
+            </div>
+
+            <div class="linha">
+                <label for="assunto">* Assunto</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="">-- Selecione --</option>
+                    <option value="reclamacao">Reclamação</option>
+                    <option value="sugestao">Sugestão</option>
+                </select>
+            </div>
+
+            <div class="linha">
+                <label for="mensagem">* Mensagem</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+            </div>
+
+            <fieldset>
+                <legend>Opções de Resposta</legend>
+                <div class="opcoes">
+                    <label>
+                        E-Mail
+                        <input type="checkbox" name="resposta_email" value="email">
+                    </label>
+
+                    <label>
+                        Telefone
+                        <input type="checkbox" name="resposta_telefone" value="telefone">
+                    </label>
+                </div>
+            </fieldset>
+
+            <div class="botao">
+                <input type="submit" value="Enviar">
+            </div>
+        </form>
+
+        <div class="facebook">
+            <a href="https://www.facebook.com/ifsppirituba/?locale=pt_BR" target="_blank">
+                <!-- coloque aqui a imagem do facebook -->
+                <img src="https://github.com/DWBA4/dwba4_semana_imagens/blob/master/facebook.png?raw=true" alt="Facebook IFSP">
+            </a>
+        </div>
+
+        <div class="rodape">
+            IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (011) 2504-0100
+        </div>
+    </div>
+</body>
+</html>
